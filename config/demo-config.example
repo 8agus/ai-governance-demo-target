@@ -1,0 +1,6 @@
+# Demo configuration placeholders only
+MODEL_PROVIDER="demo-provider"
+MODEL_NAME="demo-chat-model"
+FAKE_API_KEY="demo-placeholder-not-a-real-secret"
+SUPPORT_EMAIL="demo.user@example.com"
+SUPPORT_PHONE="555-0100"

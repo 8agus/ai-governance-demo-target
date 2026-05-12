@@ -1,0 +1,10 @@
+{
+  "name": "ai-governance-demo-target",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Controlled AI governance demo audit target",
+  "main": "src/chatbot.ts",
+  "scripts": {
+    "start": "node src/chatbot.ts"
+  }
+}
